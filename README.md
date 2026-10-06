@@ -21,6 +21,9 @@ Practice SOC investigations using simulated authentication and phishing alerts, 
 ### [Microsoft 365 Security Investigation Lab](https://github.com/Enriketa1/m365-security-investigation-lab)
 Email header analysis, BEC indicators, and simulated Microsoft 365 identity investigations.
 
+### [Defender XDR Threat Hunting](https://github.com/Enriketa1/defender-xdr-threat-hunting)
+Simulated threat hunting with KQL across endpoint, network, and identity telemetry.
+
 More hands-on SOC and security projects are in progress.
 
 ## 🎓 Background
