@@ -1,41 +1,76 @@
-# Hi, I'm Enriketa 👋
+<div align="center">
 
-I'm a cybersecurity professional based in New York with an M.S. in Cybersecurity from Pace University, focused on **Security Operations and Incident Response**.
+# Enriketa Hoxha
 
-I enjoy working on SOC investigations, alert triage, threat detection, vulnerability management, and security monitoring. This GitHub is where I document some of my hands-on labs and cybersecurity projects.
+**Cybersecurity Analyst · Security Research · Threat Detection & Incident Response**
 
-## 🛡️ What I Work With
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/enriketahoxha)
+[![ORCID](https://img.shields.io/badge/ORCID-A6CE39?style=flat-square&logo=orcid&logoColor=white)](https://orcid.org/0009-0005-0464-2494)
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/Enriketa1)
 
-- **SIEM & Security Monitoring:** Splunk, Microsoft Sentinel, Wazuh
-- **Endpoint & Microsoft Security:** Microsoft Defender, Microsoft 365, Entra ID, Intune
-- **Network & Analysis:** Wireshark, TCP/IP, DNS, Firewalls, IDS/IPS
-- **Vulnerability & Security Testing:** Nessus, Qualys, Nmap, Burp Suite
-- **Scripting:** Python, PowerShell, Bash, SQL
-- **Frameworks:** MITRE ATT&CK, NIST CSF
+*Exploring how data-driven methods can improve vulnerability prioritization, detection engineering, and security investigations.*
 
-## 🔬 Projects
+</div>
+
+## Focus
+
+```text
+Research interests       Machine Learning for Cybersecurity · Vulnerability Prioritization
+Security operations      SOC Investigation · Threat Detection · Incident Response
+Security engineering     Endpoint Telemetry · SIEM · Microsoft 365 Security
+Education                M.S. Cybersecurity, Pace University
+Certification            CompTIA Security+
+```
+
+## Research & Projects
+
+### [ML Vulnerability Prioritization Research](https://github.com/Enriketa1/ml-vulnerability-prioritization-research) · Private / Work in Progress
+
+Research on temporal leakage and label bias in machine-learning-based vulnerability prioritization, using NVD and CISA KEV data. Preliminary retrospective validation completed; interpretation, novelty, and public release remain under review. This is **not** a peer-reviewed publication or a validated production system.
 
 ### [SOC Alert Triage Lab](https://github.com/Enriketa1/soc-alert-triage-lab)
-Practice SOC investigations using simulated authentication and phishing alerts, including evidence review, severity assessment, and escalation decisions.
+
+Documented investigations of simulated security alerts, evidence review, severity assessment, escalation decisions, and SOC case reporting.
 
 ### [Microsoft 365 Security Investigation Lab](https://github.com/Enriketa1/m365-security-investigation-lab)
-Email header analysis, BEC indicators, and simulated Microsoft 365 identity investigations.
+
+Lab-based email header analysis, business-email-compromise indicators, and Microsoft 365 identity investigations.
 
 ### [Defender XDR Threat Hunting](https://github.com/Enriketa1/defender-xdr-threat-hunting)
-Simulated threat hunting with KQL across endpoint, network, and identity telemetry.
 
-More hands-on SOC and security projects are in progress.
+Simulation-based threat hunting using Kusto Query Language (KQL) across endpoint, network, and identity telemetry.
 
-## 🎓 Background
+## Technical Toolkit
 
-- **M.S. Cybersecurity**, Pace University — Cybersecurity Operations & Incident Response
-- **B.S. Software Engineering**, Epoka University
-- **CompTIA Security+**
+<div align="center">
 
-## 📫 Connect
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![PowerShell](https://img.shields.io/badge/PowerShell-5391FE?style=flat-square&logo=powershell&logoColor=white)
+![Bash](https://img.shields.io/badge/Bash-4EAA25?style=flat-square&logo=gnubash&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=postgresql&logoColor=white)
+![Wazuh](https://img.shields.io/badge/Wazuh-3CBCE8?style=flat-square)
+![Splunk](https://img.shields.io/badge/Splunk-000000?style=flat-square&logo=splunk&logoColor=white)
+![Microsoft Defender](https://img.shields.io/badge/Microsoft_Defender-0078D4?style=flat-square&logo=microsoft&logoColor=white)
+![Microsoft Sentinel](https://img.shields.io/badge/Microsoft_Sentinel-0078D4?style=flat-square)
+![Wireshark](https://img.shields.io/badge/Wireshark-1679A7?style=flat-square&logo=wireshark&logoColor=white)
+![Nmap](https://img.shields.io/badge/Nmap-0E83CD?style=flat-square)
+![Nessus](https://img.shields.io/badge/Nessus-00B3E6?style=flat-square)
+![MITRE ATT&CK](https://img.shields.io/badge/MITRE_ATT%26CK-ED1C24?style=flat-square)
 
-[LinkedIn](https://www.linkedin.com/in/enriketahoxha)
+</div>
+
+## Education & Certification
+
+- **M.S. in Cybersecurity** — Pace University, New York (2025); Cybersecurity Operations & Incident Response
+- **B.S. in Software Engineering** — Epoka University (2023)
+- **CompTIA Security+** — earned January 2025
+
+## Current Work
+
+- Investigating security events and developing reproducible SOC documentation
+- Studying machine-learning approaches to vulnerability risk prioritization
+- Building practical detection and threat-hunting projects
 
 ---
 
-*All public security projects use lab, simulated, or sanitized data.*
+<sub>Public security examples use laboratory, simulated, or sanitized data. Research claims are labeled according to their validation status.</sub>
