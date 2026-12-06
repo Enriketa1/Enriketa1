@@ -6,9 +6,10 @@
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/enriketahoxha)
 [![ORCID](https://img.shields.io/badge/ORCID-A6CE39?style=flat-square&logo=orcid&logoColor=white)](https://orcid.org/0009-0005-0464-2494)
+[![Portfolio](https://img.shields.io/badge/Portfolio-181717?style=flat-square&logo=safari&logoColor=white)](https://enriketa1.github.io/)
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/Enriketa1)
 
-*Exploring how data-driven methods can improve vulnerability prioritization, detection engineering, and security investigations.*
+<img src="https://readme-typing-svg.demolab.com?font=Inter&size=16&pause=1800&color=888888&center=true&vCenter=true&width=500&lines=Machine+Learning+for+Cybersecurity;Threat+Detection+%26+Security+Analytics;Vulnerability+Risk+Research" alt="Research interests" />
 
 </div>
 
@@ -28,17 +29,14 @@ Certification            CompTIA Security+
 
 Research on temporal leakage and label bias in machine-learning-based vulnerability prioritization, using NVD and CISA KEV data. Preliminary retrospective validation completed; interpretation, novelty, and public release remain under review. This is **not** a peer-reviewed publication or a validated production system.
 
-### [SOC Alert Triage Lab](https://github.com/Enriketa1/soc-alert-triage-lab)
-
-Documented investigations of simulated security alerts, evidence review, severity assessment, escalation decisions, and SOC case reporting.
-
-### [Microsoft 365 Security Investigation Lab](https://github.com/Enriketa1/m365-security-investigation-lab)
-
-Lab-based email header analysis, business-email-compromise indicators, and Microsoft 365 identity investigations.
-
-### [Defender XDR Threat Hunting](https://github.com/Enriketa1/defender-xdr-threat-hunting)
-
-Simulation-based threat hunting using Kusto Query Language (KQL) across endpoint, network, and identity telemetry.
+| Project | Focus | Status |
+|---|---|---|
+| [ML Intrusion Detection](https://github.com/Enriketa1/ml-intrusion-detection) | Machine learning, network security | Evaluation pending verification |
+| [KEV Risk Dashboard](https://github.com/Enriketa1/kev-risk-dashboard) | CISA KEV, Streamlit | Prototype |
+| [Wazuh & Sysmon](https://github.com/Enriketa1/wazuh-sysmon-detection-engineering) | Endpoint telemetry, detection engineering | Lab documentation |
+| [SOC Alert Triage](https://github.com/Enriketa1/soc-alert-triage-lab) | Incident response | Lab |
+| [Microsoft 365 Investigation](https://github.com/Enriketa1/m365-security-investigation-lab) | Email and identity security | Lab |
+| [Defender XDR](https://github.com/Enriketa1/defender-xdr-threat-hunting) | KQL threat hunting | Lab |
 
 ## Technical Toolkit
 
@@ -48,6 +46,10 @@ Simulation-based threat hunting using Kusto Query Language (KQL) across endpoint
 ![PowerShell](https://img.shields.io/badge/PowerShell-5391FE?style=flat-square&logo=powershell&logoColor=white)
 ![Bash](https://img.shields.io/badge/Bash-4EAA25?style=flat-square&logo=gnubash&logoColor=white)
 ![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=postgresql&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
+![Scikit-learn](https://img.shields.io/badge/Scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
+![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white)
+
 ![Wazuh](https://img.shields.io/badge/Wazuh-3CBCE8?style=flat-square)
 ![Splunk](https://img.shields.io/badge/Splunk-000000?style=flat-square&logo=splunk&logoColor=white)
 ![Microsoft Defender](https://img.shields.io/badge/Microsoft_Defender-0078D4?style=flat-square&logo=microsoft&logoColor=white)
@@ -74,3 +76,13 @@ Simulation-based threat hunting using Kusto Query Language (KQL) across endpoint
 ---
 
 <sub>Public security examples use laboratory, simulated, or sanitized data. Research claims are labeled according to their validation status.</sub>
+
+<div align="center">
+
+![Security+](https://img.shields.io/badge/CompTIA-Security%2B-C8202F?style=flat-square)
+
+<img src="https://github-readme-stats.vercel.app/api?username=Enriketa1&show_icons=true&theme=transparent&hide_border=true&hide_title=true&text_color=888888&icon_color=888888" width="420" alt="GitHub statistics" />
+
+<img src="https://komarev.com/ghpvc/?username=Enriketa1&style=flat-square&color=888888" alt="Profile views" />
+
+</div>
