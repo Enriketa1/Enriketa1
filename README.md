@@ -12,7 +12,7 @@
 
 ---
 
-Exploring the intersection of computer security and machine learning, with a focus on model reliability, cross-dataset generalization, and rigorous empirical evaluation of data-driven security methods.
+Technical background in software engineering, cybersecurity operations, and applied machine learning, with hands-on experience in threat detection, incident response, network security, vulnerability assessment, and security telemetry analysis. Research interests center on model reliability, cross-dataset generalization, data leakage, and the empirical evaluation of machine learning methods for cybersecurity. Technical work combines Python-based data analysis, NLP, SIEM analytics, and detection engineering to investigate real-world security challenges.
 
 ## Research interests
 
