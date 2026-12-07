@@ -1,94 +1,55 @@
-<div align="center">
-
 # Enriketa Hoxha
 
-**Cybersecurity Analyst | Independent Researcher**
+Cybersecurity Analyst | Independent Researcher
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/enriketahoxha)
-[![ORCID](https://img.shields.io/badge/ORCID-A6CE39?style=flat-square&logo=orcid&logoColor=white)](https://orcid.org/0009-0005-0464-2494)
-[![Portfolio](https://img.shields.io/badge/Portfolio-181717?style=flat-square&logo=safari&logoColor=white)](https://enriketa1.github.io/)
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/Enriketa1)
+[Research website](https://enriketa1.github.io/) · [ORCID](https://orcid.org/0009-0005-0464-2494) · [LinkedIn](https://www.linkedin.com/in/enriketahoxha)
 
-<img src="https://readme-typing-svg.demolab.com?font=Inter&size=16&pause=1800&color=888888&center=true&vCenter=true&width=650&lines=Exploring+the+Science+of+Cyber+Defense;Security+Research+%26+Applied+AI;Threat+Intelligence+%26+Detection+Engineering" alt="Research interests" />
+I hold an M.S. in Cybersecurity from Pace University and a B.S. in Software Engineering from Epoka University. My research interests lie at the intersection of machine learning and computer security, with an emphasis on reliable empirical evaluation, generalization across data sources, and the effects of data leakage on security models.
 
-</div>
+## Research interests
 
-## Focus
+- Machine learning for cybersecurity
+- Cross-dataset generalization and robust evaluation
+- Data leakage and dataset bias
+- Data-driven vulnerability prioritization
 
-```text
-Research interests       Applied AI · Security Research · Vulnerability Prioritization
-Security operations      SOC Investigation · Threat Detection · Incident Response
-Security engineering     Endpoint Telemetry · SIEM · Microsoft 365 Security
-Education                M.S. Cybersecurity, Pace University
-Certification            CompTIA Security+
-```
+## Research
 
-## Research & Projects
+### Beyond Accuracy: Evaluating Cross-Dataset Generalization and Data Leakage in NLP-Based Email Classification
 
-### [Beyond Accuracy: Evaluating Cross-Dataset Generalization and Data Leakage in NLP-Based Email Classification](https://github.com/Enriketa1/ai-phishing-detection) · December 2026
+December 2026 · Independent research preprint (not peer reviewed)
 
-Independent research preprint published on Zenodo (not peer reviewed). [DOI: 10.5281/zenodo.24910901](https://doi.org/10.5281/zenodo.24910901). Compares pooled and cross-source evaluation of TF-IDF email classifiers on historical corpora. Saved results suggest source-dependent performance; independent replication remains pending.
+An empirical study of pooled and cross-source evaluation of TF-IDF email classifiers, including normalized-template overlap exclusion. Saved experimental results indicate source-dependent performance; independent replication remains pending.
 
-[Read the paper (PDF)](https://github.com/Enriketa1/ai-phishing-detection/blob/main/phishing_revised_preprint.pdf) · [Code and results](https://github.com/Enriketa1/ai-phishing-detection)
+[Preprint DOI](https://doi.org/10.5281/zenodo.24910901) · [Manuscript PDF](https://github.com/Enriketa1/ai-phishing-detection/blob/main/phishing_revised_preprint.pdf) · [Code and results](https://github.com/Enriketa1/ai-phishing-detection)
 
-### [ML Vulnerability Prioritization Research](https://github.com/Enriketa1/ml-vulnerability-prioritization-research) · Private / Work in Progress
+### Temporal Leakage and Label Bias in Machine-Learning Vulnerability Prioritization
 
-Research on temporal leakage and label bias in machine-learning-based vulnerability prioritization, using NVD and CISA KEV data. Preliminary retrospective validation completed; interpretation, novelty, and public release remain under review. This is **not** a peer-reviewed publication or a validated production system.
+Research in progress · Not publicly released
 
-| Project | Focus | Status |
-|---|---|---|
-| [ML Intrusion Detection](https://github.com/Enriketa1/ml-intrusion-detection) | Machine learning, network security | Evaluation pending verification |
-| [KEV Risk Dashboard](https://github.com/Enriketa1/kev-risk-dashboard) | CISA KEV, Streamlit | Prototype |
-| [Wazuh & Sysmon](https://github.com/Enriketa1/wazuh-sysmon-detection-engineering) | Endpoint telemetry, detection engineering | Lab documentation |
-| [SOC Alert Triage](https://github.com/Enriketa1/soc-alert-triage-lab) | Incident response | Lab |
-| [Microsoft 365 Investigation](https://github.com/Enriketa1/m365-security-investigation-lab) | Email and identity security | Lab |
-| [Defender XDR](https://github.com/Enriketa1/defender-xdr-threat-hunting) | KQL threat hunting | Lab |
+A retrospective evaluation using NVD and CISA KEV data, examining temporal leakage and limitations of catalog-based outcome labels. Validation and interpretation remain under review.
 
-## Technical Toolkit
+## Selected technical projects
 
-<div align="center">
+| Project | Focus |
+|---|---|
+| [ML Intrusion Detection](https://github.com/Enriketa1/ml-intrusion-detection) | Comparative evaluation and overlap auditing; findings pending verification |
+| [KEV Risk Dashboard](https://github.com/Enriketa1/kev-risk-dashboard) | Vulnerability analytics prototype |
+| [Wazuh & Sysmon](https://github.com/Enriketa1/wazuh-sysmon-detection-engineering) | Endpoint telemetry and detection engineering lab |
+| [Defender XDR](https://github.com/Enriketa1/defender-xdr-threat-hunting) | Lab-based threat hunting |
+| [Microsoft 365 Investigation](https://github.com/Enriketa1/m365-security-investigation-lab) | Simulated email and identity security investigations |
+| [SOC Alert Triage](https://github.com/Enriketa1/soc-alert-triage-lab) | Simulated incident investigation and documentation |
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![PowerShell](https://img.shields.io/badge/PowerShell-5391FE?style=flat-square&logo=powershell&logoColor=white)
-![Bash](https://img.shields.io/badge/Bash-4EAA25?style=flat-square&logo=gnubash&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=postgresql&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
-![Scikit-learn](https://img.shields.io/badge/Scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
-![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white)
+## Education
 
-![Wazuh](https://img.shields.io/badge/Wazuh-3CBCE8?style=flat-square)
-![Splunk](https://img.shields.io/badge/Splunk-000000?style=flat-square&logo=splunk&logoColor=white)
-![Microsoft Defender](https://img.shields.io/badge/Microsoft_Defender-0078D4?style=flat-square&logo=microsoft&logoColor=white)
-![Microsoft Sentinel](https://img.shields.io/badge/Microsoft_Sentinel-0078D4?style=flat-square)
-![Wireshark](https://img.shields.io/badge/Wireshark-1679A7?style=flat-square&logo=wireshark&logoColor=white)
-![Nmap](https://img.shields.io/badge/Nmap-0E83CD?style=flat-square)
-![Nessus](https://img.shields.io/badge/Nessus-00B3E6?style=flat-square)
-![MITRE ATT&CK](https://img.shields.io/badge/MITRE_ATT%26CK-ED1C24?style=flat-square)
+- **M.S. in Cybersecurity**, Pace University, New York, 2025 — Cybersecurity Operations & Incident Response
+- **B.S. in Software Engineering**, Epoka University, 2023
+- **CompTIA Security+**, earned January 2025
 
-</div>
+## Technical background
 
-## Education & Certification
-
-- **M.S. in Cybersecurity** — Pace University, New York (2025); Cybersecurity Operations & Incident Response
-- **B.S. in Software Engineering** — Epoka University (2023)
-- **CompTIA Security+** — earned January 2025
-
-## Current Work
-
-- Investigating security events and developing reproducible SOC documentation
-- Studying machine-learning approaches to vulnerability risk prioritization
-- Building practical detection and threat-hunting projects
+Python, SQL, scikit-learn, Pandas, PowerShell, Bash, Wazuh, Sysmon, Splunk, Microsoft Sentinel, Defender XDR, KQL, Wireshark and Nmap.
 
 ---
 
-<sub>Public security examples use laboratory, simulated, or sanitized data. Research claims are labeled according to their validation status.</sub>
-
-<div align="center">
-
-![Security+](https://img.shields.io/badge/CompTIA-Security%2B-C8202F?style=flat-square)
-
-<img src="https://github-readme-stats.vercel.app/api?username=Enriketa1&show_icons=true&theme=transparent&hide_border=true&hide_title=true&text_color=888888&icon_color=888888" width="420" alt="GitHub statistics" />
-
-<img src="https://komarev.com/ghpvc/?username=Enriketa1&style=flat-square&color=888888" alt="Profile views" />
-
-</div>
+Public security examples use laboratory, simulated or sanitized data. Research claims are presented according to their validation and publication status.
