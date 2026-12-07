@@ -12,7 +12,7 @@
 
 ---
 
-Technical background in software engineering, cybersecurity operations, and applied machine learning, with hands-on experience in threat detection, incident response, network security, vulnerability assessment, and security telemetry analysis. Research interests center on model reliability, cross-dataset generalization, data leakage, and the empirical evaluation of machine learning methods for cybersecurity. Technical work combines Python-based data analysis, NLP, SIEM analytics, and detection engineering to investigate real-world security challenges.
+Exploring the intersection of computer security and machine learning, with a focus on model reliability, cross-dataset generalization, and rigorous empirical evaluation of data-driven security methods.
 
 ## Research interests
 
@@ -60,13 +60,42 @@ A retrospective evaluation using NVD and CISA KEV data, examining temporal leaka
 
 ## Technical background
 
-**Research & programming**
+### Programming & scripting
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![SQL](https://img.shields.io/badge/SQL-365B83?style=flat-square) ![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white) ![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white) ![PowerShell](https://img.shields.io/badge/PowerShell-5391FE?style=flat-square) ![Bash](https://img.shields.io/badge/Bash-4EAA25?style=flat-square&logo=gnubash&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![Java](https://img.shields.io/badge/Java-B07219?style=flat-square) ![JavaScript](https://img.shields.io/badge/JavaScript-E7A900?style=flat-square&logo=javascript&logoColor=white) ![SQL](https://img.shields.io/badge/SQL-365B83?style=flat-square) ![Bash](https://img.shields.io/badge/Bash-4EAA25?style=flat-square&logo=gnubash&logoColor=white) ![PowerShell](https://img.shields.io/badge/PowerShell-5391FE?style=flat-square)
 
-**Security engineering & analytics**
+Software development, automation and data processing.
 
-![Wazuh](https://img.shields.io/badge/Wazuh-247C83?style=flat-square) ![Sysmon](https://img.shields.io/badge/Sysmon-365B83?style=flat-square) ![Splunk](https://img.shields.io/badge/Splunk-202020?style=flat-square&logo=splunk) ![Microsoft Sentinel](https://img.shields.io/badge/Microsoft_Sentinel-0078D4?style=flat-square) ![Defender XDR](https://img.shields.io/badge/Defender_XDR-0078D4?style=flat-square) ![KQL](https://img.shields.io/badge/KQL-247C83?style=flat-square) ![Wireshark](https://img.shields.io/badge/Wireshark-1679A7?style=flat-square&logo=wireshark&logoColor=white) ![Nmap](https://img.shields.io/badge/Nmap-365B83?style=flat-square)
+### Machine learning & data science
+
+![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white) ![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white) ![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white) ![NLP](https://img.shields.io/badge/NLP-247C83?style=flat-square) ![TF-IDF](https://img.shields.io/badge/TF--IDF-365B83?style=flat-square)
+
+Classification, feature extraction, cross-dataset evaluation, leakage auditing and performance metrics.
+
+### Security operations & detection engineering
+
+![Wazuh](https://img.shields.io/badge/Wazuh-247C83?style=flat-square) ![Sysmon](https://img.shields.io/badge/Sysmon-365B83?style=flat-square) ![Splunk](https://img.shields.io/badge/Splunk-202020?style=flat-square&logo=splunk&logoColor=white) ![Microsoft Sentinel](https://img.shields.io/badge/Microsoft_Sentinel-0078D4?style=flat-square) ![Defender XDR](https://img.shields.io/badge/Defender_XDR-0078D4?style=flat-square) ![KQL](https://img.shields.io/badge/KQL-247C83?style=flat-square)
+
+SIEM monitoring, endpoint telemetry, alert triage, threat hunting and incident response.
+
+### Network & application security
+
+![Wireshark](https://img.shields.io/badge/Wireshark-1679A7?style=flat-square&logo=wireshark&logoColor=white) ![Nmap](https://img.shields.io/badge/Nmap-365B83?style=flat-square) ![Burp Suite](https://img.shields.io/badge/Burp_Suite-FF6633?style=flat-square&logo=burpsuite&logoColor=white) ![OWASP](https://img.shields.io/badge/OWASP-333333?style=flat-square&logo=owasp&logoColor=white) ![Cisco Umbrella](https://img.shields.io/badge/Cisco_Umbrella-049FD9?style=flat-square)
+
+TCP/IP, DNS, VPNs, firewalls, IDS/IPS and web application security.
+
+### Vulnerability management
+
+![Nessus](https://img.shields.io/badge/Nessus-247C83?style=flat-square) ![Qualys](https://img.shields.io/badge/Qualys-D71920?style=flat-square) ![OpenVAS](https://img.shields.io/badge/OpenVAS-56852D?style=flat-square) ![NVD](https://img.shields.io/badge/NVD-365B83?style=flat-square) ![CISA KEV](https://img.shields.io/badge/CISA_KEV-247C83?style=flat-square)
+
+Vulnerability assessment, CVSS scoring and risk prioritization.
+
+### Systems & infrastructure
+
+![Windows](https://img.shields.io/badge/Windows-0078D4?style=flat-square) ![Linux](https://img.shields.io/badge/Linux-555555?style=flat-square&logo=linux&logoColor=white) ![macOS](https://img.shields.io/badge/macOS-333333?style=flat-square&logo=apple&logoColor=white) ![Microsoft 365](https://img.shields.io/badge/Microsoft_365-0078D4?style=flat-square) ![Entra ID](https://img.shields.io/badge/Entra_ID-365B83?style=flat-square) ![Intune](https://img.shields.io/badge/Intune-247C83?style=flat-square) ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+
+Operating systems, identity and endpoint management, and version control.
+
 
 ---
 
