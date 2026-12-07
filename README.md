@@ -12,7 +12,7 @@
 
 ---
 
-I hold an M.S. in Cybersecurity from Pace University and a B.S. in Software Engineering from Epoka University. My research interests lie at the intersection of machine learning and computer security, with an emphasis on reliable empirical evaluation, generalization across data sources, and the effects of data leakage on security models.
+I am a cybersecurity analyst and independent researcher working at the intersection of computer security and machine learning. My research focuses on model reliability, cross-dataset generalization, and the challenges of applying data-driven methods to real-world security problems.
 
 ## Research interests
 
