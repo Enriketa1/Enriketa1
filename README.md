@@ -25,6 +25,12 @@ Certification            CompTIA Security+
 
 ## Research & Projects
 
+### [Beyond Accuracy: Evaluating Cross-Dataset Generalization and Data Leakage in NLP-Based Email Classification](https://github.com/Enriketa1/ai-phishing-detection) · December 2026
+
+Independent research draft (not peer reviewed). Compares pooled and cross-source evaluation of TF-IDF email classifiers on historical corpora. Saved results suggest source-dependent performance; independent replication remains pending.
+
+[Read the paper (PDF)](https://github.com/Enriketa1/ai-phishing-detection/blob/main/phishing_revised_preprint.pdf) · [Code and results](https://github.com/Enriketa1/ai-phishing-detection)
+
 ### [ML Vulnerability Prioritization Research](https://github.com/Enriketa1/ml-vulnerability-prioritization-research) · Private / Work in Progress
 
 Research on temporal leakage and label bias in machine-learning-based vulnerability prioritization, using NVD and CISA KEV data. Preliminary retrospective validation completed; interpretation, novelty, and public release remain under review. This is **not** a peer-reviewed publication or a validated production system.
