@@ -27,7 +27,7 @@ Certification            CompTIA Security+
 
 ### [Beyond Accuracy: Evaluating Cross-Dataset Generalization and Data Leakage in NLP-Based Email Classification](https://github.com/Enriketa1/ai-phishing-detection) · December 2026
 
-Independent research draft (not peer reviewed). Compares pooled and cross-source evaluation of TF-IDF email classifiers on historical corpora. Saved results suggest source-dependent performance; independent replication remains pending.
+Independent research preprint published on Zenodo (not peer reviewed). [DOI: 10.5281/zenodo.24910901](https://doi.org/10.5281/zenodo.24910901). Compares pooled and cross-source evaluation of TF-IDF email classifiers on historical corpora. Saved results suggest source-dependent performance; independent replication remains pending.
 
 [Read the paper (PDF)](https://github.com/Enriketa1/ai-phishing-detection/blob/main/phishing_revised_preprint.pdf) · [Code and results](https://github.com/Enriketa1/ai-phishing-detection)
 
