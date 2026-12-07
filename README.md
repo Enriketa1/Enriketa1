@@ -2,21 +2,21 @@
 
 # Enriketa Hoxha
 
-**Cybersecurity Analyst · Security Research · Threat Detection & Incident Response**
+**Cybersecurity Analyst | Independent Researcher**
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/enriketahoxha)
 [![ORCID](https://img.shields.io/badge/ORCID-A6CE39?style=flat-square&logo=orcid&logoColor=white)](https://orcid.org/0009-0005-0464-2494)
 [![Portfolio](https://img.shields.io/badge/Portfolio-181717?style=flat-square&logo=safari&logoColor=white)](https://enriketa1.github.io/)
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/Enriketa1)
 
-<img src="https://readme-typing-svg.demolab.com?font=Inter&size=16&pause=1800&color=888888&center=true&vCenter=true&width=500&lines=Machine+Learning+for+Cybersecurity;Threat+Detection+%26+Security+Analytics;Vulnerability+Risk+Research" alt="Research interests" />
+<img src="https://readme-typing-svg.demolab.com?font=Inter&size=16&pause=1800&color=888888&center=true&vCenter=true&width=650&lines=Exploring+the+Science+of+Cyber+Defense;Security+Research+%26+Applied+AI;Threat+Intelligence+%26+Detection+Engineering" alt="Research interests" />
 
 </div>
 
 ## Focus
 
 ```text
-Research interests       Machine Learning for Cybersecurity · Vulnerability Prioritization
+Research interests       Applied AI · Security Research · Vulnerability Prioritization
 Security operations      SOC Investigation · Threat Detection · Incident Response
 Security engineering     Endpoint Telemetry · SIEM · Microsoft 365 Security
 Education                M.S. Cybersecurity, Pace University
