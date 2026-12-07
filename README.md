@@ -58,18 +58,19 @@ A retrospective evaluation using NVD and CISA KEV data, examining temporal leaka
 - **B.S. in Software Engineering**, Epoka University, 2023
 - **CompTIA Security+**, earned January 2025
 
-## Technical background
+## Technical Stack
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white) ![Linux](https://img.shields.io/badge/Linux-555555?style=flat-square&logo=linux&logoColor=white) ![Microsoft Security](https://img.shields.io/badge/Microsoft_Security-0078D4?style=flat-square) ![Wazuh](https://img.shields.io/badge/Wazuh-247C83?style=flat-square) ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+**Programming & Machine Learning**
 
-| Area | Technologies & methods |
-|---|---|
-| Programming | Python, Java, JavaScript, SQL, Bash, PowerShell |
-| Machine learning | scikit-learn, Pandas, NumPy, NLP, model evaluation |
-| Security operations | Splunk, Sentinel, Wazuh, Sysmon, Defender XDR, KQL |
-| Network & application security | Wireshark, Nmap, Burp Suite, OWASP, Cisco Umbrella |
-| Vulnerability management | Nessus, Qualys, OpenVAS, CVSS, NVD, CISA KEV |
-| Systems & infrastructure | Windows, Linux, macOS, Microsoft 365, Entra ID, Intune, Git |
+<img src="https://cdn.simpleicons.org/python" alt="Python" title="Python" width="32" height="32" /> &nbsp; <img src="https://cdn.simpleicons.org/javascript" alt="JavaScript" title="JavaScript" width="32" height="32" /> &nbsp; <img src="https://cdn.simpleicons.org/gnubash" alt="Bash" title="Bash" width="32" height="32" /> &nbsp; <img src="https://cdn.simpleicons.org/pandas" alt="Pandas" title="Pandas" width="32" height="32" /> &nbsp; <img src="https://cdn.simpleicons.org/numpy" alt="NumPy" title="NumPy" width="32" height="32" /> &nbsp; <img src="https://cdn.simpleicons.org/scikitlearn" alt="scikit-learn" title="scikit-learn" width="32" height="32" />
+
+Python · Java · JavaScript · SQL · Bash · PowerShell · Pandas · NumPy · scikit-learn
+
+**Cybersecurity & Infrastructure**
+
+<img src="https://cdn.simpleicons.org/splunk" alt="Splunk" title="Splunk" width="32" height="32" /> &nbsp; <img src="https://cdn.simpleicons.org/wireshark" alt="Wireshark" title="Wireshark" width="32" height="32" /> &nbsp; <img src="https://cdn.simpleicons.org/burpsuite" alt="Burp Suite" title="Burp Suite" width="32" height="32" /> &nbsp; <img src="https://cdn.simpleicons.org/linux" alt="Linux" title="Linux" width="32" height="32" /> &nbsp; <img src="https://cdn.simpleicons.org/git" alt="Git" title="Git" width="32" height="32" />
+
+Splunk · Wazuh · Sentinel · Defender XDR · Sysmon · Wireshark · Nmap · Nessus · Linux · Git
 
 
 ---
