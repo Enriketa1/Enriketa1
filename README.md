@@ -12,7 +12,7 @@
 
 ---
 
-I am a cybersecurity analyst and independent researcher working at the intersection of computer security and machine learning. My research focuses on model reliability, cross-dataset generalization, and the challenges of applying data-driven methods to real-world security problems.
+Exploring the intersection of computer security and machine learning, with a focus on model reliability, cross-dataset generalization, and rigorous empirical evaluation of data-driven security methods.
 
 ## Research interests
 
