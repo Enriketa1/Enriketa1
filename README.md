@@ -8,11 +8,11 @@
 
 ## About
 
-I'm a **SOC analyst at [Stargrid Solutions](https://www.stargridsolutions.com)** and an independent researcher in New York. I study whether security machine learning holds up outside the lab: on new data sources, over time, and without leaked answers.
+Machine learning models in security often look near-perfect in the lab, then struggle on data they have never seen. My research measures that gap and looks for ways to evaluate models that defenders can actually trust.
 
-- **Now:** security monitoring, alert triage, incident response and Microsoft 365 security at Stargrid Solutions
-- **Researching:** cross-dataset generalization, data leakage and label bias in ML for security
-- **Background:** M.S. Cybersecurity (Pace University) · B.S. Software Engineering (Epoka University) · CompTIA Security+
+- 🔬 **Research focus:** cross-dataset generalization · data leakage · label bias · vulnerability prioritization
+- 🛡️ **Hands-on:** security monitoring, alert triage, threat hunting, detection engineering, Microsoft 365 security
+- 🎓 **Background:** M.S. Cybersecurity, Pace University · B.S. Software Engineering, Epoka University · CompTIA Security+
 
 ## Research
 
@@ -35,14 +35,6 @@ Email classifiers that look near-perfect on a mixed test set score much lower wh
 `Work in progress`
 
 How the timing of vulnerability information and incomplete outcome labels can inflate retrospective ML evaluation, using NVD records and the CISA Known Exploited Vulnerabilities catalog.
-
-## Experience
-
-| Role | Organization | Dates |
-| :--- | :--- | :--- |
-| **SOC Analyst** | [Stargrid Solutions](https://www.stargridsolutions.com) · New York | Jul 2026 – Present |
-| Junior Cybersecurity Analyst | [NeaTech Solutions](https://neatechsolutions.com/) · Remote | Sep 2025 – Jul 2026 |
-| Junior Cybersecurity Analyst | [ISSAT](https://issat.al/en/) · Tirana, Albania | Jan 2022 – Jun 2023 |
 
 ## Projects
 
