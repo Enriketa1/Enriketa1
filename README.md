@@ -8,9 +8,7 @@
 
 ## About me
 
-Cybersecurity analyst based in New York with a background in software engineering and graduate training in cybersecurity. My work combines security operations, endpoint telemetry, vulnerability analysis and applied machine learning.
-
-I am particularly interested in how models generalize across datasets and changing environments, and how the quality of security data affects the reliability of detection systems.
+Cybersecurity analyst with an M.S. in Cybersecurity and a B.S. in Software Engineering. Research interests include trustworthy machine learning, threat detection, and the evaluation of data-driven security systems.
 
 ## Research
 
@@ -35,7 +33,7 @@ This study compares pooled and source-held-out evaluation of TF-IDF email classi
 
 This study investigates how the timing of vulnerability information and incomplete outcome labels influence retrospective machine-learning evaluation. It uses NVD records and CISA's Known Exploited Vulnerabilities catalog, treating catalog inclusion as an observed outcome rather than proof of all exploitation activity. Validation and interpretation remain under review.
 
-## Selected projects
+## Repositories
 
 | Repository | Research or engineering focus |
 | :--- | :--- |
