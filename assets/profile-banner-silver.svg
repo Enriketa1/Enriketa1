@@ -1,1 +1,36 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="240" viewBox="0 0 1100 240"><defs><linearGradient id="b" x2="1" y2="1"><stop stop-color="#111214"/><stop offset=".5" stop-color="#26282c"/><stop offset="1" stop-color="#101113"/></linearGradient><pattern id="p" width="36" height="36" patternUnits="userSpaceOnUse" patternTransform="rotate(35)"><path d="M0 0V36" stroke="#d0d4da" stroke-opacity=".055"/></pattern></defs><rect width="1100" height="240" rx="10" fill="url(#b)"/><rect width="1100" height="240" rx="10" fill="url(#p)"/><path d="M0 239H1100" stroke="#aeb4bc" opacity=".5"/><g text-anchor="middle" font-family="Arial,Helvetica,sans-serif"><text x="550" y="112" font-size="48" font-weight="600" fill="#f4f4f5" letter-spacing="1">Enriketa Hoxha</text><text x="550" y="153" font-size="19" fill="#c0c4cb" letter-spacing="1">Cybersecurity · Artificial Intelligence · Machine Learning</text></g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="260" viewBox="0 0 1100 260">
+  <defs>
+    <linearGradient id="name" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#2dd4bf"/>
+      <stop offset=".55" stop-color="#38bdf8"/>
+      <stop offset="1" stop-color="#818cf8"/>
+    </linearGradient>
+    <radialGradient id="glow" cx=".5" cy=".35" r=".6">
+      <stop offset="0" stop-color="#2dd4bf" stop-opacity=".16"/>
+      <stop offset=".5" stop-color="#38bdf8" stop-opacity=".05"/>
+      <stop offset="1" stop-color="#07080b" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" fill="none" stroke="#ffffff" stroke-opacity=".045"/>
+    </pattern>
+    <radialGradient id="fade" cx=".5" cy=".4" r=".7">
+      <stop offset="0" stop-color="#fff"/>
+      <stop offset="1" stop-color="#fff" stop-opacity="0"/>
+    </radialGradient>
+    <mask id="m"><rect width="1100" height="260" fill="url(#fade)"/></mask>
+    <clipPath id="r"><rect width="1100" height="260" rx="16"/></clipPath>
+  </defs>
+  <g clip-path="url(#r)">
+    <rect width="1100" height="260" fill="#07080b"/>
+    <rect width="1100" height="260" fill="url(#grid)" mask="url(#m)"/>
+    <rect width="1100" height="260" fill="url(#glow)"/>
+    <rect x=".5" y=".5" width="1099" height="259" rx="15.5" fill="none" stroke="#ffffff" stroke-opacity=".09"/>
+    <rect x="0" y="257" width="1100" height="3" fill="url(#name)" opacity=".85"/>
+  </g>
+  <g text-anchor="middle">
+    <text x="550" y="70" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="14" fill="#98a2ae" letter-spacing="1.5">NEW YORK  ·  SOC ANALYST  ·  INDEPENDENT RESEARCHER</text>
+    <text x="550" y="138" font-family="'Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="62" font-weight="800" letter-spacing="-1.5" fill="url(#name)">Enriketa Hoxha</text>
+    <text x="550" y="178" font-family="'Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="19" fill="#c9d0d8">Does security machine learning hold up outside the lab?</text>
+    <text x="550" y="218" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="14" fill="#5f6873"><tspan fill="#2dd4bf">$</tspan> pooled F1 <tspan fill="#38bdf8">0.9863</tspan>  →  cross-source F1 <tspan fill="#818cf8">0.8059</tspan>  <tspan fill="#fb7185">(−18.0 pts)</tspan></text>
+  </g>
+</svg>
