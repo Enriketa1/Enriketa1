@@ -1,8 +1,8 @@
 <div align="center">
 
-<img src="assets/profile-banner.svg" width="100%" alt="Enriketa Hoxha — Security and Artificial Intelligence"/>
+<img src="assets/profile-banner-warm.svg" width="100%" alt="Enriketa Hoxha — Security and Artificial Intelligence"/>
 
-[![Website](https://img.shields.io/badge/Website-164E63?style=flat-square&logo=githubpages&logoColor=white)](https://enriketa1.github.io/) [![ORCID](https://img.shields.io/badge/ORCID-A6CE39?style=flat-square&logo=orcid&logoColor=white)](https://orcid.org/0009-0005-0464-2494) [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/enriketahoxha)
+[![Website](https://img.shields.io/badge/Website-65574C?style=flat-square&logo=githubpages&logoColor=white)](https://enriketa1.github.io/) [![ORCID](https://img.shields.io/badge/ORCID-A6CE39?style=flat-square&logo=orcid&logoColor=white)](https://orcid.org/0009-0005-0464-2494) [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/enriketahoxha)
 
 </div>
 
