@@ -1,24 +1,23 @@
 <div align="center">
 
-<img width="100%" alt="Enriketa Hoxha | Security and AI" src="https://capsule-render.vercel.app/api?type=rect&color=0:080F20,55:142C49,100:075B69&height=180&text=Enriketa%20Hoxha&fontSize=46&fontColor=E2F8FF&fontAlignY=38&desc=COMPUTER%20SECURITY%20%2F%20MACHINE%20LEARNING&descSize=15&descAlignY=68"/>
+<img src="assets/security-ai-research.svg" width="100%" alt="Enriketa Hoxha — Security and Artificial Intelligence"/>
 
-<img alt="Research focus" src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=17&pause=1800&color=159EAD&center=true&vCenter=true&width=520&lines=Security+Analytics+%2F+Machine+Learning;Detection+Engineering+%2F+Threat+Research;Reliable+Models+%2F+Rigorous+Evaluation"/>
-
-[![Portfolio](https://img.shields.io/badge/Portfolio-101C30?style=for-the-badge&logo=githubpages&logoColor=67E8F9)](https://enriketa1.github.io/) [![ORCID](https://img.shields.io/badge/ORCID-101C30?style=for-the-badge&logo=orcid&logoColor=67E8F9)](https://orcid.org/0009-0005-0464-2494) [![LinkedIn](https://img.shields.io/badge/LinkedIn-101C30?style=for-the-badge&logo=linkedin&logoColor=67E8F9)](https://www.linkedin.com/in/enriketahoxha)
+[![Website](https://img.shields.io/badge/Website-164E63?style=flat-square&logo=githubpages&logoColor=white)](https://enriketa1.github.io/) [![ORCID](https://img.shields.io/badge/ORCID-A6CE39?style=flat-square&logo=orcid&logoColor=white)](https://orcid.org/0009-0005-0464-2494) [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/enriketahoxha)
 
 </div>
 
-```yaml
-profile:
-  role: Cybersecurity Analyst & Independent Researcher
-  location: New York
-  education: MS Cybersecurity
-  focus: [Security AI, Model Reliability, Detection Engineering]
-```
+## Research focus
 
-I am a cybersecurity analyst and independent researcher exploring how machine learning can support reliable security decisions. My interests include cross-dataset generalization, data leakage, distribution shifts, and vulnerability prioritization.
+I am a cybersecurity analyst and independent researcher investigating the reliability of machine learning in security applications.
 
-## 01 / Research & AI
+| Machine Learning & AI | Cybersecurity | Empirical Evaluation |
+| :--- | :--- | :--- |
+| Cross-dataset generalization | Threat detection | Data leakage |
+| Distribution shifts | Vulnerability prioritization | Dataset and label bias |
+
+**Security data → Feature extraction → Machine learning → Robust evaluation**
+
+## Publications & ongoing research
 
 **[Beyond Accuracy: Evaluating Cross-Dataset Generalization and Data Leakage in NLP-Based Email Classification](https://doi.org/10.5281/zenodo.24910901)**
 
@@ -34,7 +33,7 @@ An empirical comparison of pooled and cross-source evaluation of TF-IDF email cl
 
 A retrospective evaluation using NVD and CISA KEV data, examining temporal leakage and limitations of catalog-based outcome labels. Validation and interpretation remain under review.
 
-## 02 / Security engineering & applied ML
+## Applied research & security labs
 
 | Repository | Research or engineering focus |
 | :--- | :--- |
@@ -45,10 +44,10 @@ A retrospective evaluation using NVD and CISA KEV data, examining temporal leaka
 | [Microsoft 365 Investigation](https://github.com/Enriketa1/m365-security-investigation-lab) | Simulated email and identity investigations |
 | [SOC Alert Triage](https://github.com/Enriketa1/soc-alert-triage-lab) | Simulated incident investigation and documentation |
 
-## 03 / Technical arsenal
+## Research & engineering toolkit
 
 <div align="center">
-<img src="https://skillicons.dev/icons?i=py,java,js,bash,powershell,linux,windows,git,github,sklearn&theme=dark&perline=10" alt="Programming and systems tools" />
+<img src="https://cdn.simpleicons.org/python" alt="python" width="30" height="30"/> &nbsp; <img src="https://cdn.simpleicons.org/openjdk" alt="openjdk" width="30" height="30"/> &nbsp; <img src="https://cdn.simpleicons.org/javascript" alt="javascript" width="30" height="30"/> &nbsp; <img src="https://cdn.simpleicons.org/gnubash" alt="gnubash" width="30" height="30"/> &nbsp; <img src="https://cdn.simpleicons.org/pandas" alt="pandas" width="30" height="30"/> &nbsp; <img src="https://cdn.simpleicons.org/numpy" alt="numpy" width="30" height="30"/> &nbsp; <img src="https://cdn.simpleicons.org/scikitlearn" alt="scikitlearn" width="30" height="30"/> &nbsp; <img src="https://cdn.simpleicons.org/streamlit" alt="streamlit" width="30" height="30"/> &nbsp; <img src="https://cdn.simpleicons.org/splunk" alt="splunk" width="30" height="30"/> &nbsp; <img src="https://cdn.simpleicons.org/wireshark" alt="wireshark" width="30" height="30"/> &nbsp; <img src="https://cdn.simpleicons.org/burpsuite" alt="burpsuite" width="30" height="30"/> &nbsp; <img src="https://cdn.simpleicons.org/linux" alt="linux" width="30" height="30"/> &nbsp; <img src="https://cdn.simpleicons.org/git" alt="git" width="30" height="30"/>
 </div>
 
 | Area | Technologies |
@@ -59,7 +58,7 @@ A retrospective evaluation using NVD and CISA KEV data, examining temporal leaka
 | Network & endpoint security | Sysmon, Wireshark, Nmap, Nessus, Burp Suite |
 | Systems & frameworks | Linux, Windows, Git, MITRE ATT&CK |
 
-## 04 / Education & credentials
+## Education & credentials
 
 **Pace University** — M.S. in Cybersecurity, 2025  
 Cybersecurity Operations & Incident Response
