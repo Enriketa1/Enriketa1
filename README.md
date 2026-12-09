@@ -33,16 +33,22 @@ This study compares pooled and source-held-out evaluation of TF-IDF email classi
 
 This study investigates how the timing of vulnerability information and incomplete outcome labels influence retrospective machine-learning evaluation. It uses NVD records and CISA's Known Exploited Vulnerabilities catalog, treating catalog inclusion as an observed outcome rather than proof of all exploitation activity. Validation and interpretation remain under review.
 
-## Repositories
+## Projects
 
-| Repository | Research or engineering focus |
-| :--- | :--- |
-| [ML Intrusion Detection](https://github.com/Enriketa1/ml-intrusion-detection) | Machine-learning classification of network intrusion data, with comparative evaluation and overlap auditing; findings pending verification |
-| [KEV Risk Dashboard](https://github.com/Enriketa1/kev-risk-dashboard) | Interactive vulnerability analytics prototype using known-exploited vulnerability data |
-| [Wazuh & Sysmon](https://github.com/Enriketa1/wazuh-sysmon-detection-engineering) | Windows endpoint telemetry collection, Sysmon configuration and Wazuh event analysis |
-| [Defender XDR](https://github.com/Enriketa1/defender-xdr-threat-hunting) | Lab-based threat hunting using endpoint events and security investigation queries |
-| [Microsoft 365 Investigation](https://github.com/Enriketa1/m365-security-investigation-lab) | Simulated email and identity investigations, evidence review and incident documentation |
-| [SOC Alert Triage](https://github.com/Enriketa1/soc-alert-triage-lab) | Alert triage, event correlation and structured case documentation in simulated scenarios |
+<p align="center">
+<a href="https://github.com/Enriketa1/ml-intrusion-detection"><img width="48%" alt="ml-intrusion-detection" src="https://github-readme-stats.vercel.app/api/pin/?username=Enriketa1&amp;repo=ml-intrusion-detection&amp;theme=transparent&amp;hide_border=false&amp;border_color=777777&amp;show_owner=false" /></a>
+<a href="https://github.com/Enriketa1/kev-risk-dashboard"><img width="48%" alt="kev-risk-dashboard" src="https://github-readme-stats.vercel.app/api/pin/?username=Enriketa1&amp;repo=kev-risk-dashboard&amp;theme=transparent&amp;hide_border=false&amp;border_color=777777&amp;show_owner=false" /></a>
+</p>
+
+<p align="center">
+<a href="https://github.com/Enriketa1/wazuh-sysmon-detection-engineering"><img width="48%" alt="wazuh-sysmon-detection-engineering" src="https://github-readme-stats.vercel.app/api/pin/?username=Enriketa1&amp;repo=wazuh-sysmon-detection-engineering&amp;theme=transparent&amp;hide_border=false&amp;border_color=777777&amp;show_owner=false" /></a>
+<a href="https://github.com/Enriketa1/defender-xdr-threat-hunting"><img width="48%" alt="defender-xdr-threat-hunting" src="https://github-readme-stats.vercel.app/api/pin/?username=Enriketa1&amp;repo=defender-xdr-threat-hunting&amp;theme=transparent&amp;hide_border=false&amp;border_color=777777&amp;show_owner=false" /></a>
+</p>
+
+<p align="center">
+<a href="https://github.com/Enriketa1/m365-security-investigation-lab"><img width="48%" alt="m365-security-investigation-lab" src="https://github-readme-stats.vercel.app/api/pin/?username=Enriketa1&amp;repo=m365-security-investigation-lab&amp;theme=transparent&amp;hide_border=false&amp;border_color=777777&amp;show_owner=false" /></a>
+<a href="https://github.com/Enriketa1/soc-alert-triage-lab"><img width="48%" alt="soc-alert-triage-lab" src="https://github-readme-stats.vercel.app/api/pin/?username=Enriketa1&amp;repo=soc-alert-triage-lab&amp;theme=transparent&amp;hide_border=false&amp;border_color=777777&amp;show_owner=false" /></a>
+</p>
 
 ## Technical skills
 
