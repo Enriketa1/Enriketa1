@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/security-ai-research.svg" width="100%" alt="Enriketa Hoxha — Security and Artificial Intelligence"/>
+<img src="assets/profile-banner.svg" width="100%" alt="Enriketa Hoxha — Security and Artificial Intelligence"/>
 
 [![Website](https://img.shields.io/badge/Website-164E63?style=flat-square&logo=githubpages&logoColor=white)](https://enriketa1.github.io/) [![ORCID](https://img.shields.io/badge/ORCID-A6CE39?style=flat-square&logo=orcid&logoColor=white)](https://orcid.org/0009-0005-0464-2494) [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/enriketahoxha)
 
@@ -13,7 +13,7 @@ Cybersecurity analyst based in New York, interested in the reliability of machin
 
 **[Beyond Accuracy: Evaluating Cross-Dataset Generalization and Data Leakage in NLP-Based Email Classification](https://doi.org/10.5281/zenodo.24910901)**
 
-*Independent preprint · December 2026 · Not peer reviewed*
+*Preprint · December 2026 · Not peer reviewed*
 
 An empirical comparison of pooled and cross-source evaluation of TF-IDF email classifiers, including normalized-template overlap exclusion. Saved results indicate source-dependent performance; independent replication remains pending.
 
