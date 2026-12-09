@@ -6,18 +6,10 @@
 
 </div>
 
-## Research focus
+Cybersecurity analyst based in New York, interested in the reliability of machine learning in security applications.
 
-I am a cybersecurity analyst and independent researcher investigating the reliability of machine learning in security applications.
+## Research
 
-| Machine Learning & AI | Cybersecurity | Empirical Evaluation |
-| :--- | :--- | :--- |
-| Cross-dataset generalization | Threat detection | Data leakage |
-| Distribution shifts | Vulnerability prioritization | Dataset and label bias |
-
-**Security data → Feature extraction → Machine learning → Robust evaluation**
-
-## Publications & ongoing research
 
 **[Beyond Accuracy: Evaluating Cross-Dataset Generalization and Data Leakage in NLP-Based Email Classification](https://doi.org/10.5281/zenodo.24910901)**
 
@@ -33,7 +25,7 @@ An empirical comparison of pooled and cross-source evaluation of TF-IDF email cl
 
 A retrospective evaluation using NVD and CISA KEV data, examining temporal leakage and limitations of catalog-based outcome labels. Validation and interpretation remain under review.
 
-## Applied research & security labs
+## Selected projects
 
 | Repository | Research or engineering focus |
 | :--- | :--- |
@@ -44,11 +36,7 @@ A retrospective evaluation using NVD and CISA KEV data, examining temporal leaka
 | [Microsoft 365 Investigation](https://github.com/Enriketa1/m365-security-investigation-lab) | Simulated email and identity investigations |
 | [SOC Alert Triage](https://github.com/Enriketa1/soc-alert-triage-lab) | Simulated incident investigation and documentation |
 
-## Research & engineering toolkit
-
-<div align="center">
-<img src="https://cdn.simpleicons.org/python" alt="python" width="30" height="30"/> &nbsp; <img src="https://cdn.simpleicons.org/openjdk" alt="openjdk" width="30" height="30"/> &nbsp; <img src="https://cdn.simpleicons.org/javascript" alt="javascript" width="30" height="30"/> &nbsp; <img src="https://cdn.simpleicons.org/gnubash" alt="gnubash" width="30" height="30"/> &nbsp; <img src="https://cdn.simpleicons.org/pandas" alt="pandas" width="30" height="30"/> &nbsp; <img src="https://cdn.simpleicons.org/numpy" alt="numpy" width="30" height="30"/> &nbsp; <img src="https://cdn.simpleicons.org/scikitlearn" alt="scikitlearn" width="30" height="30"/> &nbsp; <img src="https://cdn.simpleicons.org/streamlit" alt="streamlit" width="30" height="30"/> &nbsp; <img src="https://cdn.simpleicons.org/splunk" alt="splunk" width="30" height="30"/> &nbsp; <img src="https://cdn.simpleicons.org/wireshark" alt="wireshark" width="30" height="30"/> &nbsp; <img src="https://cdn.simpleicons.org/burpsuite" alt="burpsuite" width="30" height="30"/> &nbsp; <img src="https://cdn.simpleicons.org/linux" alt="linux" width="30" height="30"/> &nbsp; <img src="https://cdn.simpleicons.org/git" alt="git" width="30" height="30"/>
-</div>
+## Technical skills
 
 | Area | Technologies |
 | :--- | :--- |
