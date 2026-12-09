@@ -6,16 +6,26 @@
 
 </div>
 
-Cybersecurity analyst based in New York, interested in the reliability of machine learning in security applications.
+## About me
+
+Cybersecurity analyst based in New York with a background in software engineering and graduate training in cybersecurity. My work combines security operations, endpoint telemetry, vulnerability analysis and applied machine learning.
+
+I am particularly interested in how models generalize across datasets and changing environments, and how the quality of security data affects the reliability of detection systems.
 
 ## Research
-
 
 **[Beyond Accuracy: Evaluating Cross-Dataset Generalization and Data Leakage in NLP-Based Email Classification](https://doi.org/10.5281/zenodo.24910901)**
 
 *Preprint · December 2026 · Not peer reviewed*
 
-An empirical comparison of pooled and cross-source evaluation of TF-IDF email classifiers, including normalized-template overlap exclusion. Saved results indicate source-dependent performance; independent replication remains pending.
+This study compares pooled and source-held-out evaluation of TF-IDF email classifiers, controlling for overlapping normalized text templates. It examines whether strong benchmark results translate to unfamiliar data sources. Independent replication remains pending.
+
+| Evaluation | Logistic regression F1 |
+| :--- | ---: |
+| Pooled evaluation | 0.9863 |
+| Mean cross-source evaluation after template exclusion | 0.8059 |
+
+*Reported experimental results; not a production performance guarantee.*
 
 [Manuscript](https://github.com/Enriketa1/ai-phishing-detection/blob/main/phishing_revised_preprint.pdf) · [DOI](https://doi.org/10.5281/zenodo.24910901) · [Code and results](https://github.com/Enriketa1/ai-phishing-detection)
 
@@ -23,28 +33,40 @@ An empirical comparison of pooled and cross-source evaluation of TF-IDF email cl
 
 *Ongoing research · Not publicly released*
 
-A retrospective evaluation using NVD and CISA KEV data, examining temporal leakage and limitations of catalog-based outcome labels. Validation and interpretation remain under review.
+This study investigates how the timing of vulnerability information and incomplete outcome labels influence retrospective machine-learning evaluation. It uses NVD records and CISA's Known Exploited Vulnerabilities catalog, treating catalog inclusion as an observed outcome rather than proof of all exploitation activity. Validation and interpretation remain under review.
 
 ## Selected projects
 
 | Repository | Research or engineering focus |
 | :--- | :--- |
-| [ML Intrusion Detection](https://github.com/Enriketa1/ml-intrusion-detection) | Comparative evaluation and overlap auditing; findings pending verification |
-| [KEV Risk Dashboard](https://github.com/Enriketa1/kev-risk-dashboard) | Vulnerability analytics prototype |
-| [Wazuh & Sysmon](https://github.com/Enriketa1/wazuh-sysmon-detection-engineering) | Endpoint telemetry and detection engineering lab |
-| [Defender XDR](https://github.com/Enriketa1/defender-xdr-threat-hunting) | Lab-based threat hunting |
-| [Microsoft 365 Investigation](https://github.com/Enriketa1/m365-security-investigation-lab) | Simulated email and identity investigations |
-| [SOC Alert Triage](https://github.com/Enriketa1/soc-alert-triage-lab) | Simulated incident investigation and documentation |
+| [ML Intrusion Detection](https://github.com/Enriketa1/ml-intrusion-detection) | Machine-learning classification of network intrusion data, with comparative evaluation and overlap auditing; findings pending verification |
+| [KEV Risk Dashboard](https://github.com/Enriketa1/kev-risk-dashboard) | Interactive vulnerability analytics prototype using known-exploited vulnerability data |
+| [Wazuh & Sysmon](https://github.com/Enriketa1/wazuh-sysmon-detection-engineering) | Windows endpoint telemetry collection, Sysmon configuration and Wazuh event analysis |
+| [Defender XDR](https://github.com/Enriketa1/defender-xdr-threat-hunting) | Lab-based threat hunting using endpoint events and security investigation queries |
+| [Microsoft 365 Investigation](https://github.com/Enriketa1/m365-security-investigation-lab) | Simulated email and identity investigations, evidence review and incident documentation |
+| [SOC Alert Triage](https://github.com/Enriketa1/soc-alert-triage-lab) | Alert triage, event correlation and structured case documentation in simulated scenarios |
 
 ## Technical skills
 
-| Area | Technologies |
-| :--- | :--- |
-| Programming | Python, Java, JavaScript, SQL, Bash, PowerShell |
-| Data science | Pandas, NumPy, scikit-learn, Streamlit |
-| Security analytics | Splunk, Wazuh, Microsoft Sentinel, Defender XDR, KQL |
-| Network & endpoint security | Sysmon, Wireshark, Nmap, Nessus, Burp Suite |
-| Systems & frameworks | Linux, Windows, Git, MITRE ATT&CK |
+**Programming & scripting**
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![Java](https://img.shields.io/badge/Java-B07219?style=flat-square&logo=openjdk&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-B59B12?style=flat-square&logo=javascript&logoColor=white) ![SQL](https://img.shields.io/badge/SQL-4169E1?style=flat-square&logo=postgresql&logoColor=white) ![Bash](https://img.shields.io/badge/Bash-4EAA25?style=flat-square&logo=gnubash&logoColor=white) ![PowerShell](https://img.shields.io/badge/PowerShell-4266A3?style=flat-square&logo=powershell&logoColor=white)
+
+**Machine learning & data analysis**
+
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white) ![NumPy](https://img.shields.io/badge/NumPy-4D77CF?style=flat-square&logo=numpy&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-E58B24?style=flat-square&logo=scikitlearn&logoColor=white) ![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white)
+
+**Security operations & detection**
+
+![Splunk](https://img.shields.io/badge/Splunk-303238?style=flat-square&logo=splunk&logoColor=white) ![Wazuh](https://img.shields.io/badge/Wazuh-0055DA?style=flat-square&logo=wazuh&logoColor=white) ![Microsoft Sentinel](https://img.shields.io/badge/Microsoft%20Sentinel-0078D4?style=flat-square) ![Defender XDR](https://img.shields.io/badge/Defender%20XDR-2864B4?style=flat-square) ![KQL](https://img.shields.io/badge/KQL-4266A3?style=flat-square) ![Sysmon](https://img.shields.io/badge/Sysmon-555B65?style=flat-square) ![MITRE ATT&CK](https://img.shields.io/badge/MITRE%20ATT%26CK-C33C3C?style=flat-square&logo=mitre&logoColor=white)
+
+**Network & application security**
+
+![Wireshark](https://img.shields.io/badge/Wireshark-1679A7?style=flat-square&logo=wireshark&logoColor=white) ![Nmap](https://img.shields.io/badge/Nmap-435D8D?style=flat-square) ![Nessus](https://img.shields.io/badge/Nessus-0078A8?style=flat-square) ![Burp Suite](https://img.shields.io/badge/Burp%20Suite-E66A24?style=flat-square&logo=burpsuite&logoColor=white)
+
+**Systems & development**
+
+![Linux](https://img.shields.io/badge/Linux-B99A22?style=flat-square&logo=linux&logoColor=white) ![Windows](https://img.shields.io/badge/Windows-0078D4?style=flat-square) ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 
 ## Education & credentials
 
