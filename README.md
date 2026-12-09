@@ -8,7 +8,7 @@
 
 ## About me
 
-Cybersecurity analyst with an M.S. in Cybersecurity and a B.S. in Software Engineering. Research interests include trustworthy machine learning, threat detection, and the evaluation of data-driven security systems.
+Cybersecurity analyst focused on security operations, detection engineering, and reliable machine learning for security applications.
 
 ## Research
 
